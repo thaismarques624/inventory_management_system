@@ -1,0 +1,10 @@
+backup_projeto_crud/
+├── main.py
+├── estoque/
+│   ├── estoque.py
+│   └── estoque.csv
+├── produto/
+│   └── produto.py
+├── gerenciador/
+│   └── gerenciador.py
+└── README.md

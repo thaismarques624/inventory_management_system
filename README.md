@@ -96,3 +96,7 @@ Developed for academic purposes, focusing on:
 - Object-Oriented Programming
 - Data Structures
 - Migration from C++ to Python
+
+## 🌐 Language
+
+⚠️ The system is currently available in Portuguese only.
